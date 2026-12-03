@@ -56,6 +56,7 @@ export const companies: Company[] = [
   { id: 64, ini: "LQ", name: "Looqbox", desc: "Conversational business intelligence for retail", type: "ativo", site: "https://looqbox.com" },
   { id: 13, ini: "SB", name: "SpeedBird", desc: "Aerial logistics operation with autonomous drones", type: "ativo", site: "https://speedbird.aero", logo: "https://speedbird.aero/icon.svg" },
   { id: 22, ini: "TA", name: "TripAround", desc: "Hospitality facility management system", type: "ativo", site: "https://www.triparound.com" },
+  { id: 69, ini: "GX", name: "Galaxies", desc: "Marketing decision intelligence to validate campaigns before launch", type: "ativo", site: "https://www.galaxieslabs.com" },
 
   // ── Realized ── ordem desta lista = ordem da aba "Realized".
   { id: 10, ini: "RD", name: "RD Station", desc: "Marketing automation, acquired by TOTVS", type: "saida", highlight: true, sel: 11, site: "https://www.rdstation.com" },
@@ -118,7 +119,7 @@ export interface Stat {
 }
 export const heroStats: Stat[] = [
   { value: "25", suffix: "+", label: "Years operating" },
-  { value: "67", label: "Investments" },
+  { value: "68", label: "Investments" },
   { value: "40", label: "Realized" },
 ];
 export const trackStats: Stat[] = [
