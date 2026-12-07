@@ -52,11 +52,11 @@ export const companies: Company[] = [
   { id: 66, ini: "DS", name: "DexScreener", desc: "Real-time analytics for decentralized exchanges", type: "ativo", site: "https://dexscreener.com" },
   { id: 18, ini: "SS", name: "Safespace", desc: "Whistleblowing channel and corporate compliance", type: "ativo", site: "https://safe.space" },
   { id: 20, ini: "SL", name: "Slang", desc: "AI-driven corporate English training", type: "ativo", site: "https://slangapp.com" },
-  { id: 16, ini: "TS", name: "Triple Session", desc: "Training and analytics for sales teams", type: "ativo", site: "https://triplesession.com" },
+  { id: 69, ini: "GX", name: "Galaxies", desc: "Marketing decision intelligence to validate campaigns before launch", type: "ativo", site: "https://www.galaxieslabs.com" },
   { id: 64, ini: "LQ", name: "Looqbox", desc: "Conversational business intelligence for retail", type: "ativo", site: "https://looqbox.com" },
   { id: 13, ini: "SB", name: "SpeedBird", desc: "Aerial logistics operation with autonomous drones", type: "ativo", site: "https://speedbird.aero", logo: "https://speedbird.aero/icon.svg" },
   { id: 22, ini: "TA", name: "TripAround", desc: "Hospitality facility management system", type: "ativo", site: "https://www.triparound.com" },
-  { id: 69, ini: "GX", name: "Galaxies", desc: "Marketing decision intelligence to validate campaigns before launch", type: "ativo", site: "https://www.galaxieslabs.com" },
+  { id: 16, ini: "TS", name: "Triple Session", desc: "Training and analytics for sales teams", type: "ativo", site: "https://triplesession.com" },
 
   // ── Realized ── ordem desta lista = ordem da aba "Realized".
   { id: 10, ini: "RD", name: "RD Station", desc: "Marketing automation, acquired by TOTVS", type: "saida", highlight: true, sel: 11, site: "https://www.rdstation.com" },
