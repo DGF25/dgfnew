@@ -221,7 +221,7 @@ const PAGE_CSS = `
 .fb-user a { color: var(--green-accent); }
 .fb-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
 .fb-filter[aria-pressed="true"] { background: var(--green-bright); border-color: var(--green-bright); color: #fff; }
-.fb-grid { display: grid; grid-template-columns: 1fr; gap: 14px; align-items: start; }
+.fb-grid { display: grid; grid-template-columns: 1fr; gap: 14px; align-items: stretch; }
 @media (min-width: 768px) { .fb-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1100px) { .fb-grid { grid-template-columns: repeat(3, 1fr); } }
 .fb-card { background: rgba(255,255,255,0.025); border: 1px solid rgba(255,255,255,0.08); border-radius: var(--r-lg); padding: 22px; display: flex; flex-direction: column; gap: 14px; }
